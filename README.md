@@ -1,4 +1,4 @@
-# InfinityGambit
+# InfinityGacha
 Hardcore strategy tatical game project
 -----------------------------------------
 College project
